@@ -15,6 +15,7 @@ Welcome to Waifu Catcher! 🎀
 Waifu Catcher is a Telegram-based anime character collection game where users can catch, collect and manage their favourite anime characters.
 
 This Privacy Policy explains what information may be collected, why it is used, and how users can request its deletion.
+
 🔞 Character Content Notice: Waifu Catcher may feature anime characters with mature or suggestive themes, including characters marked with the Erotic rarity label. This label is a game classification and does not necessarily indicate explicit content.
 
 2. 🔐 𝑰𝒏𝒇𝒐𝒓𝒎𝒂𝒕𝒊𝒐𝒏 𝑾𝒆 𝑪𝒐𝒍𝒍𝒆𝒄𝒕

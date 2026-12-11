@@ -1,58 +1,86 @@
-Privacy Policy — Waifu Catcher
+💜 𓆩 WAIFU CATCHER 𓆪
 
-Effective Date: December 11, 2026
+✦ 𝑷𝒓𝒊𝒗𝒂𝒄𝒚 𝑷𝒐𝒍𝒊𝒄𝒚 ✦
 
-1. Introduction
+«🌙 Your privacy matters. We respect your data and are committed to handling it responsibly.»
 
-Waifu Catcher is a Telegram bot that allows users to collect anime characters and interact with collection-related features.
+📅 Effective Date: December 11, 2026
 
-This Privacy Policy explains what information the bot may collect, how it is used, and how users can request its deletion.
+---
 
-2. Information We Collect
+1. 💜 𝑰𝒏𝒕𝒓𝒐𝒅𝒖𝒄𝒕𝒊𝒐𝒏
 
-Depending on how you use the bot, it may store:
+Welcome to Waifu Catcher! 🎀
 
-- Telegram user ID.
-- Telegram group or chat ID.
-- Character collection and ownership records.
-- Catching and gameplay activity.
-- Character-related preferences and interactions.
-- Information and media IDs submitted for bot features.
+Waifu Catcher is a Telegram-based anime character collection game where users can catch, collect and manage their favourite anime characters.
 
-The bot does not need your Telegram password.
+This Privacy Policy explains what information may be collected, why it is used, and how users can request its deletion.
+🔞 Character Content Notice: Waifu Catcher may feature anime characters with mature or suggestive themes, including characters marked with the Erotic rarity label. This label is a game classification and does not necessarily indicate explicit content.
 
-3. How We Use Information
+2. 🔐 𝑰𝒏𝒇𝒐𝒓𝒎𝒂𝒕𝒊𝒐𝒏 𝑾𝒆 𝑪𝒐𝒍𝒍𝒆𝒄𝒕
 
-Information may be used to:
+Depending on your interaction with the bot, the following information may be stored:
 
-- Operate the character collection system.
-- Save character ownership and game progress.
-- Manage group-specific bot features.
-- Prevent duplicate entries and misuse.
-- Maintain bot functionality and troubleshoot issues.
+- 🆔 Telegram User ID
+- 💬 Telegram Group and Chat ID
+- 🌸 Character collection and ownership records
+- 🎮 Catching and gameplay activity
+- ⚙️ Bot preferences and interactions
+- 🖼️ Media identifiers submitted for bot features
 
-4. Data Storage and Security
+Important: Waifu Catcher does not require your Telegram password.
 
-Information is stored in the bot's database on its hosting infrastructure. Reasonable measures are taken to protect stored information. However, no online service can guarantee absolute security.
+3. 🎮 𝑯𝒐𝒘 𝑾𝒆 𝑼𝒔𝒆 𝒀𝒐𝒖𝒓 𝑫𝒂𝒕𝒂
 
-5. Sharing of Information
+Collected information may be used to:
 
-We do not intend to sell users' personal information. Information may be processed by Telegram and the infrastructure providers required to operate the bot.
+- ✨ Operate character collection features.
+- 💎 Save character ownership and game progress.
+- 👥 Manage group-specific features.
+- 🛡️ Prevent duplicate entries and misuse.
+- 🔧 Maintain and improve bot functionality.
 
-6. Data Retention and Deletion
+4. 🗄️ 𝑫𝒂𝒕𝒂 𝑺𝒕𝒐𝒓𝒂𝒈𝒆 & 𝑺𝒆𝒄𝒖𝒓𝒊𝒕𝒚
 
-Some information may remain stored while needed to operate the bot.
+Your bot-related information is stored in a database on the bot's hosting infrastructure.
 
-Users may contact the bot owner to request access to or deletion of their stored bot-related information. Certain records may need to be retained temporarily for operational or security reasons.
+We take reasonable steps to protect stored information. However, no digital platform or storage system can guarantee complete security.
 
-7. Children's Privacy
+5. 🤝 𝑫𝒂𝒕𝒂 𝑺𝒉𝒂𝒓𝒊𝒏𝒈
 
-The bot is not intended to collect sensitive personal information. Users should avoid sharing passwords, private contact information, or other sensitive details with the bot.
+💜 We do not intend to sell users' personal information.
 
-8. Changes to This Policy
+Information may be processed by Telegram and hosting or infrastructure providers when necessary to operate the bot.
 
-This Privacy Policy may be updated when bot features or data practices change. Updated versions will be published at the same public URL.
+6. 🧹 𝑫𝒂𝒕𝒂 𝑹𝒆𝒕𝒆𝒏𝒕𝒊𝒐𝒏 & 𝑫𝒆𝒍𝒆𝒕𝒊𝒐𝒏
 
-9. Contact
+Some information may be retained for as long as it is required to operate the bot.
 
-For privacy-related questions or data deletion requests, contact the Waifu Catcher bot owner through the bot's official Telegram support channel.
+Users can contact the bot owner to request access to or deletion of their bot-related information.
+
+Certain records may need to be retained temporarily for operational or security purposes.
+
+7. 🌷 𝑪𝒉𝒊𝒍𝒅𝒓𝒆𝒏'𝒔 𝑷𝒓𝒊𝒗𝒂𝒄𝒚
+
+Waifu Catcher is not designed to collect sensitive personal information.
+
+Users should avoid sharing passwords, private contact details or other sensitive information through the bot.
+
+8. 🔄 𝑷𝒐𝒍𝒊𝒄𝒚 𝑼𝒑𝒅𝒂𝒕𝒆𝒔
+
+This Privacy Policy may be updated when bot features or data practices change.
+
+Any updated version will be published at the same official URL.
+
+9. 📩 𝑪𝒐𝒏𝒕𝒂𝒄𝒕 & 𝑺𝒖𝒑𝒑𝒐𝒓𝒕
+
+Have a privacy-related question or want to request data deletion?
+
+💌 Contact the Waifu Catcher Bot Owner through the bot's official Telegram support channel.
+
+---
+
+<text-align-placeholder/>💜 WAIFU CATCHER
+✦ Collect • Catch • Enjoy ✦
+
+🌙 Thank you for being part of our community!
